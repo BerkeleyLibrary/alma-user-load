@@ -22,17 +22,12 @@ gem 'base64'
 gem 'ostruct'
 
 # Alma requires XML for their sync
-gem 'nokogiri', '~> 1.12', '>= 1.12.5'
+gem 'nokogiri', '~> 1.19', '>= 1.19.5'
 
 # AND the file has to be zipped
-gem 'rubyzip', '~> 2.3.2'
+gem 'rubyzip', '~> 3.4'
 
 gem 'rspec_junit_formatter'
-
-# For SFTPing zip file
-gem 'bcrypt_pbkdf', '~> 1.1'
-gem 'ed25519', '~> 1.3'
-gem 'net-sftp', '~> 3.0'
 
 # TODO: - set these up as "dev" or "test"
 gem 'dotenv', '~> 2.7', '>= 2.7.6'
